@@ -1,0 +1,16 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+Dist/
+
+# Local-only or intermediate artwork. Runtime atlases are tracked explicitly.
+Resources/LocalArt/
+Resources/Concepts/*-chroma.png
+Resources/Generated/*-chroma.png
+Resources/Generated/happy-pet.png
+Resources/Generated/held.png
+Resources/Generated/eat-treat.png
+Resources/Generated/chat-reactions.png
+Resources/Generated/startle-land.png
